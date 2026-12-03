@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="350" viewBox="0 0 800 350">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#c2410c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="350" fill="url(#bg)"/>
+  <!-- code window -->
+  <rect x="200" y="50" width="400" height="250" rx="12" fill="#1e293b"/>
+  <rect x="200" y="50" width="400" height="36" rx="12" fill="#334155"/>
+  <rect x="200" y="74" width="400" height="12" fill="#334155"/>
+  <circle cx="225" cy="68" r="7" fill="#ef4444"/>
+  <circle cx="247" cy="68" r="7" fill="#eab308"/>
+  <circle cx="269" cy="68" r="7" fill="#22c55e"/>
+  <g font-family="Consolas, monospace" font-size="18">
+    <text x="225" y="125" fill="#38bdf8">&lt;header&gt;</text>
+    <text x="225" y="155" fill="#38bdf8">&lt;section&gt;</text>
+    <text x="250" y="185" fill="#f472b6">&lt;article&gt;</text>
+    <text x="275" y="215" fill="#cbd5e1">...</text>
+    <text x="250" y="245" fill="#f472b6">&lt;/article&gt;</text>
+    <text x="225" y="275" fill="#38bdf8">&lt;/section&gt;</text>
+  </g>
+  <text x="700" y="320" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#ffffff" opacity="0.35" text-anchor="middle">HTML5</text>
+</svg>
